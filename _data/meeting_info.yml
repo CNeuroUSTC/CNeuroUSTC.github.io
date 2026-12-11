@@ -6,6 +6,22 @@
   authors: "None"
   location: "To Be Determined"
 
+- presenter: Qilin Zhang
+  date: 2026/12/04 4:00pm
+  paper: "Bayesian Computation through Cortical Latent Dynamics"
+  url: "https://doi.org/10.1016/j.neuron.2019.06.012"
+  pdf: "None"
+  authors: "Hansem Sohn, Devika Narain, Nicolas Meirhaeghe, Mehrdad Jazayeri"
+  location: "329A"
+
+- presenter: Qilin Zhang
+  date: 2026/12/04 4:00pm
+  paper: "Neural implementation of Bayesian inference in a sensorimotor behavior"
+  url: "https://doi.org/10.1038/s41593-018-0233-y"
+  pdf: "None"
+  authors: "Timothy R. Darlington, Jeffrey M. Beck, Stephen G. Lisberger"
+  location: "329A"
+
 - presenter: Yifei Zhang
   date: 2026/11/20 4:00pm
   paper: "Contextual inference in learning and memory"
