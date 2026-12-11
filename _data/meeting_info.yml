@@ -6,6 +6,22 @@
   authors: "None"
   location: "To Be Determined"
 
+- presenter: Yifei Zhang
+  date: 2026/11/20 4:00pm
+  paper: "Contextual inference in learning and memory"
+  url: "https://doi.org/10.1016/j.tics.2022.10.004"
+  pdf: "None"
+  authors: "James B. Heald, Máté Lengyel, Daniel M. Wolpert"
+  location: "329A"
+
+- presenter: Yifei Zhang
+  date: 2026/11/20 4:00pm
+  paper: "Chaotic neural dynamics facilitate probabilistic computations through sampling"
+  url: "https://doi.org/10.1073/pnas.2312992121"
+  pdf: "None"
+  authors: "Yu Terada, Taro Toyoizumi"
+  location: "329A"
+
 - presenter: Xing Chen
   date: 2026/11/06 4:00pm
   paper: "Discovering cognitive strategies with tiny recurrent neural networks."
